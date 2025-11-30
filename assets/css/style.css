@@ -1,0 +1,286 @@
+/* ===============================
+   GLOBAL STYLE
+================================= */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f7f9fc;
+    color: #2c3e50;
+}
+
+h2 {
+    margin: 20px 0 10px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #34495e;
+}
+
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+}
+
+header h1 {
+    font-size:18px;
+    margin:0;
+}
+
+/* NAV BUTTONS */
+nav button {
+    margin-right:8px;
+    padding:6px 12px;
+    border-radius:8px;
+    border:1px solid transparent;
+    background:transparent;
+    cursor:pointer;
+}
+
+nav button.active {
+    background:#2b7a78;
+    color:#fff;
+}
+
+/* ===============================
+   TABLE STYLE
+================================= */
+.table-wrapper {
+    margin-top: 15px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+table th,
+table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #eaecef;
+    text-align: left;
+    font-size: 14px;
+}
+
+table th {
+    background: #f0f3f7;
+    font-weight: 700;
+}
+
+table tbody tr:hover {
+    background: #f8fafd;
+}
+
+/* ===============================
+   FORM INPUT STYLE
+================================= */
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #cbd4e0;
+    margin-top: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 3px rgba(52, 152, 219, 0.4);
+}
+
+/* ===============================
+   BUTTON STYLE
+================================= */
+.btn {
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: #3498db;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #2980b9;
+}
+
+.btn-danger {
+    background: #e74c3c;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #c0392b;
+}
+
+.btn-warning {
+    background: #f39c12;
+    color: white;
+}
+
+.btn-warning:hover {
+    background: #d8890b;
+}
+
+.btn-secondary {
+    background: #95a5a6;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #7f8c8d;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ===============================
+   STATUS BADGE
+================================= */
+.badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+    text-align: center;
+}
+
+.badge-aman {
+    background: #2ecc71;
+    color: white;
+}
+
+.badge-menipis {
+    background: #f39c12;
+    color: white;
+}
+
+.badge-kosong {
+    background: #e74c3c;
+    color: white;
+}
+
+/* ===============================
+   TOOLTIP
+================================= */
+.tooltip {
+    position: absolute;
+    background: #2c3e50;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    white-space: nowrap;
+    z-index: 1000;
+    opacity: 0;
+    transform: translateY(-5px);
+    transition: 0.2s ease;
+}
+
+.tooltip.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===============================
+   FILTER PANEL
+================================= */
+.filter-panel {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.filter-group {
+    margin-bottom: 10px;
+}
+
+.filter-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #34495e;
+}
+
+/* ===============================
+   MODAL COMPONENT
+================================= */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal-box {
+    background: white;
+    width: 400px;
+    max-width: 90%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.modal-header {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.modal-footer {
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+/* ===============================
+   SEARCH BAR & SMALL ELEMENTS
+================================= */
+.search-box {
+    width: 300px;
+    margin-bottom: 15px;
+}
+
+.small-text {
+    font-size: 12px;
+    color: #7f8c8d;
+}
+
+/* Utility */
+.catatan-preview {
+    color: #0077cc;
+    cursor: pointer;
+    margin-left:6px;
+}
